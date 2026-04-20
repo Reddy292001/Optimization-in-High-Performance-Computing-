@@ -142,8 +142,7 @@ Add your name, course, instructor, and GitHub link here before submission.
 
 Example:
 
-- **Name:** Your Name
-- **Course:** Course Name
-- **Instructor:** Instructor Name
-- **GitHub:** Your repository link
+- **Name:** Sai Venkata Bharath Reddy Singareddy
+- **Course:** Algorithms and Data Structures (MSCS-532-B01) 
+
 
